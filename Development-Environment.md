@@ -1,16 +1,16 @@
 # Description of the development environment.
 
 1. Operating System
-   Microsoft Windows 10
+   - Microsoft Windows 10
 
 2. Editor
-   Github Atom
+   - Github Atom
 
 3. Source Control
-   Github
+   - Github
 
 4. Project Management Software
-   Slack
+   - Slack
 
 5. 3rd Party Modules
-   Pygame
+   - Pygame
