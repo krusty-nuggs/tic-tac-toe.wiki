@@ -1,7 +1,7 @@
 # Description of the development environment.
 
-1. 
-2.
-3.
+1. Operating System
+2. Editor
+3. Source Control
 4.
-5.
+5. 3rd Party Modules
