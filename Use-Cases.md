@@ -11,3 +11,7 @@ After the first player enters their name, and picks a piece, the second player w
 Next, the program starts a game of tic-tac-toe, and a board is initialized and displayed in a window on the screen. The first player begins game play by choosing a free space on the board. The board updates the state of the game with the space selected. The game analyzes whether it is in a winning state, and if it is, indicates who is the winner. If it is in draw state, and indicates the game is a draw. Or if the game is not in a winning state, in which case, the game continues.
 
 ## Alternate Flow
+
+## Exception Flow
+
+## Post Conditions
