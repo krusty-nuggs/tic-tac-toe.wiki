@@ -9,7 +9,7 @@
 3. Source Control
    - Github
 
-4. Project Management Software
+4. Project Communication Software
    - Slack
 
 5. 3rd Party Modules
