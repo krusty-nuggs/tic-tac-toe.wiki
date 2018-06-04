@@ -1,1 +1,1 @@
-Welcome to the Tic-Tac-Toe wiki!
+## Welcome to the Tic-Tac-Toe wiki!
